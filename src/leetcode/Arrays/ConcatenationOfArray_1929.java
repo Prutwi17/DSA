@@ -2,9 +2,9 @@ package leetcode.Arrays;
 
 import java.util.Arrays;
 
-public class ConcatenationofArray_1929 {
+public class ConcatenationOfArray_1929 {
     public static void main(String[] args) {
-        int arr[] = {1,2,3,4};
+        int[] arr = {1,2,3,4};
         System.out.println(Arrays.toString(getConcatenation(arr)));
     }
     public static int[] getConcatenation(int[] nums) {
@@ -15,7 +15,6 @@ public class ConcatenationofArray_1929 {
             ans[i] = nums[i];
             ans[i + nums.length] = nums[i];
         }
-
         return ans;
     }
 }
